@@ -1,0 +1,1 @@
+Issue with editability in Blackboard. CC 1.1 HTML Objects are editable but brought in as attached files, rather than as items.
