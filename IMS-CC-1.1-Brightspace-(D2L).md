@@ -1,0 +1,1 @@
+Brightspace allows for HTML objects to be integrated into content and edited
